@@ -1,1 +1,23 @@
-hd
+[
+  {
+    "id": "part-1",
+    "title": "DLS 26/27 Awesome Gameplay - Part 1",
+    "thumbnail": "part1.jpg",
+    "video": "Part 1.mp4",
+    "duration": "10:25",
+    "views": "1.2K",
+    "date": "Dec 23, 2026",
+    "postUrl": "/p/video-player.html?v=part-1"
+  },
+  {
+    "id": "part-2",
+    "title": "Epic Comeback Match Highlights - Part 2",
+    "thumbnail": "part2.jpg",
+    "video": "Part 2.mp4",
+    "duration": "08:15",
+    "views": "850",
+    "date": "Dec 24, 2026",
+    "postUrl": "/p/video-player.html?v=part-2"
+  }
+]
+
